@@ -62,7 +62,6 @@ def main(argv: list[str] | None = None) -> dict:
     res["top_features"] = feature_importance(gbm, Xtr_gb.columns, fig_dir)
 
     revenue = X_te["rev_Mean"].fillna(X_tr["rev_Mean"].median()).to_numpy()
-
     campaign = Campaign(
         y=y_te.to_numpy(),
         risk=p_gb,
