@@ -1,0 +1,24 @@
+# Client data is confidential and never committed: place Client.csv and Record.csv in data/ locally.
+data/*
+!data/README.md
+
+# Generated outputs (the committed charts live in reports/figures/)
+output/
+fig/
+inputs.json
+results.json
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Notebooks / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
